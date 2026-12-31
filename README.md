@@ -18,7 +18,7 @@
 
 | Файл | Размер | Что на кадре |
 |---|---|---|
-| [`screenshots/squad_left_1080x1920.png`](screenshots/squad_left_1080x1920.png) | 1080×1920 PNG | Финал «Отряд тебя оставил»: итоги похода, разбор похода и журнал поступков |
+| [`screenshots/squad_left_1080x1920.png`](screenshots/squad_left_1080x1920.png) | 1080×1920 PNG | Финал «Отряд тебя оставил»: итоги похода и разбор похода |
 
 ![Финал «Отряд тебя оставил»](screenshots/squad_left_1080x1920.png)
 
